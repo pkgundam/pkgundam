@@ -29,4 +29,4 @@ A skills report built from FDE job postings.
 
 ## Elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/phanigundamraj) · I also explain these ideas on [YouTube](https://www.youtube.com/@PhaniGundamraj).
+[LinkedIn](https://www.linkedin.com/in/phanigundamraj) · I also explain these ideas on [YouTube](https://www.youtube.com/@PhaniGundamraj) and in [plain-English notes](https://github.com/pkgundam/ai-engineering-notes).
