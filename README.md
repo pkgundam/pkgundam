@@ -17,7 +17,7 @@ An appointment agent that asks a person before it acts. Input, output and tool g
 How to test an agent before launch, on every code change, and in production.
 
 **[What companies want from Forward Deployed Engineers](https://github.com/pkgundam/fde-research-2026)**
-A skills report built from FDE job postings.
+My analysis of 276 job postings from 151 companies: what is asked for, and what is actually the job. ([Interactive report](https://www.owlhub.dev/articles/fde-2026))
 
 ## Before AI
 
